@@ -10,7 +10,7 @@ Atlético Madrid,    Madrid    ## use Atlético de Madrid - why? why not?
 ii) Atlético Madrid B
   | Ath Madrid B [en]
 
-Real Madrid,   Madrid
+Real Madrid, @ Estadio Santiago Bernabéu,   Madrid
   | Real M. | R. Madrid | Real Madrid CF | Real Madrid Club de Fútbol    ## add Madrid ?
 ii) Real Madrid B
   | Real Madrid CF B
@@ -42,7 +42,7 @@ Málaga CF,   Málaga
 ii) Málaga CF B
   | Málaga B
 
-Sevilla FC,   Sevilla
+Sevilla FC, @ Estadio Ramón Sánchez-Pizjuán,   Sevilla
   | Sevilla  | Sevilla Fútbol Club | FC Sevilla
 ii) Sevilla FC B
   | Sevilla B
@@ -133,7 +133,7 @@ Racing Ferrol,  Ferrol
 
 == Comunidad Valenciana ==
 
-Valencia CF,    Valencia
+Valencia CF, @ Estadio Mestalla,    Valencia
   | Valencia | Valencia Club de Fútbol | FC Valencia | CF Valencia
 Levante UD,     Valencia
   | Levante | UD Levante | Levante Unión Deportiva
@@ -154,7 +154,7 @@ CD Castellón,   Castellón de la Plana
   | Castellón
   | Club Deportivo Castellón
 
-Villarreal CF,    Villarreal
+Villarreal CF, @ Estadio de la Cerámica,    Villarreal
   | Villarreal | FC Villarreal
   | Villarreal Club de Fútbol
   | Villareal      ## fix (allow) typo Villareal
@@ -286,7 +286,7 @@ CD Tenerife,   Santa Cruz de Tenerife
 
 == ??? ==
 
-CA Osasuna,    Pamplona
+CA Osasuna, @ Estadio El Sadar,    Pamplona
   | Osasuna | At. Osasuna | Club Atlético Osasuna
 
 
