@@ -15,10 +15,10 @@ Chelsea FC, 1905, @ Stamford Bridge, London (Fulham)    ## Greater London
   | Chelsea | FC Chelsea
   | Chelsea Football Club
 
-Tottenham Hotspur FC, 1882, @ White Hart Lane, London (Tottenham)   ## Greater London
+Tottenham Hotspur FC, 1882, @ Tottenham Hotspur Stadium, London (Tottenham)   ## Greater London
   | Tottenham | Tottenham Hotspur | Spurs | Tottenham H.
   | Tottenham Hotspur Football Club
-West Ham United FC, 1895, @ Boleyn Ground, London (Upton Park)   ## Greater London
+West Ham United FC, 1895, @ London Stadium, London (Stratford)   ## Greater London
   | West Ham  | West Ham United
   | West Ham United Football Club
 Fulham FC, 1879,  @ Craven Cottage,  London (Fulham)   ## London (Fulham), Greater London
@@ -46,7 +46,7 @@ Millwall FC,      @ The Den,     London (South Bermondsey)        # London (Sout
   | Millwall | FC Millwall
   | Millwall Football Club
   | Millwall Athletic FC   # old name before season 1925/6
-Brentford FC,        @ Griffin Park,  London (Brentford)        #  London (Brentford)  or London-Brentford, Greater London
+Brentford FC,        @ Gtech Community Stadium,  London (Brentford)        #  London (Brentford)  or London-Brentford, Greater London
   | Brentford | FC Brentford
   | Brentford Football Club
 Leyton Orient FC,     @ Brisbane Road,  London  ##   London (Leyton) or London-Leyton
@@ -90,7 +90,7 @@ Wealdstone FC,  1899,   London (Ruislip)
 
 
 
-Everton FC, 1878,  @ Goodison Park, Liverpool (Walton) › Lancashire   ## North West England
+Everton FC, 1878,  @ Hill Dickinson Stadium, Liverpool › Lancashire   ## North West England
   | Everton | FC Everton
   | Everton Football Club
 Liverpool FC, 1892, @ Anfield, Liverpool (Anfield) › Lancashire
